@@ -163,5 +163,19 @@ cada comando.
 
 ## Estado do projeto
 
-O Versiona Go está em fase de planejamento e documentação. Ainda não há código
-de aplicação implementado.
+O Versiona Go possui uma estrutura inicial de aplicação Go com:
+
+- módulo Go configurado;
+- ponto de entrada em `cmd/versiona`;
+- camada simples de CLI em `internal/cli`;
+- comandos iniciais em `internal/commands`;
+- modelos base em `internal/core`;
+- utilitário de hash em `internal/utils`;
+- testes unitários iniciais.
+
+Os comandos de versionamento ainda serão implementados nas próximas fases. Hoje,
+o comando abaixo já deve executar a ajuda da CLI:
+
+```bash
+go run ./cmd/versiona help
+```

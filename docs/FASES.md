@@ -5,13 +5,13 @@ seleção devem ser atualizadas conforme o desenvolvimento avançar.
 
 ## Fase 1: preparação do projeto Go
 
-- [ ] Inicializar o módulo com `go mod init`
-- [ ] Criar a estrutura inicial de diretórios
-- [ ] Configurar o ponto de entrada em `cmd/versiona`
-- [ ] Definir convenções de erros e saída no terminal
+- [x] Inicializar o módulo com `go mod init`
+- [x] Criar a estrutura inicial de diretórios
+- [x] Configurar o ponto de entrada em `cmd/versiona`
+- [x] Definir convenções de erros e saída no terminal
 - [ ] Configurar formatação e análise estática
-- [ ] Preparar a estrutura de testes
-- [ ] Validar execução inicial da CLI
+- [x] Preparar a estrutura de testes
+- [x] Validar execução inicial da CLI
 
 Resultado esperado:
 
@@ -148,4 +148,3 @@ go build -o versiona ./cmd/versiona
 - [ ] Revisar compatibilidade entre as implementações
 - [ ] Priorizar funcionalidades futuras
 - [ ] Publicar a primeira versão estável
-
